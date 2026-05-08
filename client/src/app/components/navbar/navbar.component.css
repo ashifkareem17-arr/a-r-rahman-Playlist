@@ -1,0 +1,17 @@
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: blue;
+    color: white;
+    padding: 20px;
+    gap: 10px;
+  }
+  
+  .icon {
+  
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;   /* ✅ makes it round */
+      object-fit: cover;    /* ✅ keeps image properly inside circle */
+  }

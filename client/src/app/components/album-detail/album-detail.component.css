@@ -1,0 +1,102 @@
+.detail-container {
+    padding: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  .back-btn {
+    background: #ff4081;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 24px;
+    display: inline-block;
+  }
+  
+  .back-btn:hover {
+    background: #e73370;
+  }
+  
+  /* Album Header */
+  .album-header {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin-bottom: 36px;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  }
+  
+  .album-poster {
+    width: 180px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+  }
+  
+  .album-info h2 {
+    font-size: 28px;
+    margin: 0 0 12px;
+    color: #222;
+  }
+  
+  .album-info p {
+    margin: 6px 0;
+    font-size: 15px;
+    color: #555;
+  }
+  
+  /* Songs Table */
+  .songs-section h3 {
+    font-size: 20px;
+    margin-bottom: 16px;
+    color: #333;
+  }
+  
+  .songs-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  }
+  
+  .songs-table thead {
+    background: #ff4081;
+    color: white;
+  }
+  
+  .songs-table th,
+  .songs-table td {
+    padding: 13px 18px;
+    text-align: left;
+    font-size: 14px;
+  }
+  
+  .songs-table tbody tr:nth-child(even) {
+    background: #fafafa;
+  }
+  
+  .songs-table tbody tr:hover {
+    background: #fff0f5;
+  }
+  
+  .no-songs {
+    color: #888;
+    font-size: 15px;
+    padding: 20px 0;
+  }
+  
+  .not-found {
+    text-align: center;
+    padding: 60px;
+    color: #888;
+  }
+  

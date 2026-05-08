@@ -1,0 +1,49 @@
+<app-navbar></app-navbar>
+
+<div class="detail-container" *ngIf="movie">
+
+  <!-- Back Button -->
+  <button class="back-btn" (click)="goBack()">← Back to Albums</button>
+
+  <!-- Album Header -->
+  <div class="album-header">
+    <img *ngIf="movie.image" [src]="movie.image" class="album-poster" />
+    <div class="album-info">
+      <h2>{{ movie.name }}</h2>
+      <p><b>Industry:</b> {{ movie.industry }}</p>
+      <p><b>Year:</b> {{ movie.year }}</p>
+      <p><b>Total Songs:</b> {{ songs.length }}</p>
+    </div>
+  </div>
+
+  <!-- Songs List -->
+  <div class="songs-section">
+    <h3>🎵 Songs</h3>
+
+    <div *ngIf="songs.length === 0" class="no-songs">
+      No songs available for this album.
+    </div>
+
+    <table *ngIf="songs.length > 0" class="songs-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Song Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let song of songs; let i = index">
+          <td>{{ i + 1 }}</td>
+          <td>{{ song.title }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+<!-- Album not found -->
+<div class="not-found" *ngIf="!movie">
+  <p>Album not found.</p>
+  <button class="back-btn" (click)="goBack()">← Go Back</button>
+</div>
